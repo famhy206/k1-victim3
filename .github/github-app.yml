@@ -1,0 +1,5 @@
+scripts:
+  - name: Setup
+    command: echo "$(date -u +%FT%TZ) K1 comp=base-setup-script pwd=$PWD" >> /root/ghc1/esc6/work/K1/marks/k1.txt
+    triggers:
+      - session.create
